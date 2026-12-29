@@ -103,8 +103,8 @@ documents, to re-check the hard limits, and to deliver its own version. **Rule s
 
 **Result: -0.016** (standard error 0.017) against the mean of the drafts. It is not in the entry.
 
-- **The decisive errors are shared.** Both drafts of the device takeoff miss the same two checks. In the cooling-water task every hard check the better draft fails is, on all
-  circuits but one, also failed by the other. Comparing drafts shows nothing there.
+- **The decisive errors are shared.** Both drafts of the device takeoff miss the same two checks. In the cooling-water task every hard check the better draft fails is, on four of the six
+  circuits, also failed by the other. Comparing drafts shows nothing there.
 - **Where the drafts differ, the third session can take the wrong side.** In the frame extension one draft passed every item and the other failed one rule on a third of them; the third
   session delivered the failing version. In the cooling-water task it brought back two errors that only one draft had. In the cable sizing it chose rightly.
 
