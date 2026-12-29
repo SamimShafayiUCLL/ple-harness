@@ -1,0 +1,30 @@
+The complete low-voltage conductor, equipment grounding, raceway, duct-bank, and cable-tray design package for Project P-4210 (Building 4210, Consolidated Support Facility) has been delivered to:
+
+* `/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip` (52.4 KB, 5 top-level files):
+  1. `wire_schedule.csv` — 32 circuits, exact 27 required columns, lengths measured from orthogonal `E-611`–`E-616` polylines plus `E-618` rises plus `8 ft/end` termination allowances, with full ampacity, voltage-drop, ambient, CCC, and audit fields.
+  2. `E-621_wire_schedule.dxf` — Issued-for-construction contract sheet `E-621` (Project `P-4210` title block, general notes, abbreviation list, and 32 single-`TEXT`-entity fixed-width schedule rows matching `wire_schedule.csv` column order, sizes, materials, and EGCs; visually verified via rendering).
+  3. `calc_book.xlsx` — Three stored-value sheets (`front_sheet`, `duct_assignment`, `cost_ledger`, zero formulas) documenting all required, supplemental, and explicitly rejected design parameters, exact duct assignments, and cent-reconciled material/labour ledger.
+  4. `design_basis.md` — Opening fenced JSON block with all required fields followed by the engineering narrative covering codes of record, environmental derivations, voltage-drop chain allocation, service-entrance sizing, duct-bank thermal analysis, material/tray/standardization decisions, and cost ledger.
+  5. `constraint_register.xlsx` — 148 atomic single-clause, single-requirement rows tracing every engineered requirement and conflict resolution across all governing criteria and project documents.
+
+### Key Engineering Results
+
+* **Codes of Record & Precedence:** **2024 IBC** and **2023 NFPA 70** adopted via **UFC 1-200-01** (Change 4, 17 Dec 2024), governing alongside **UFC 3-501-01**, **UFC 3-520-01**, **NSA-WR EDS-26 Rev 4**, and basis-of-design **Cascadia Wire Engineering Data Section 4 (2026-1)**. Where criteria differ, the most restrictive requirement governs. Superseded/non-BOD documents (`EDS-26 Rev 2`, `E-601 Rev A`, `Meridian Cable MC-BW-2025`, and power-limited `E-401`) were excluded.
+* **Environmental & Ampacity Basis:** Ampacities calculated under engineering supervision per **NFPA 70 Article 310 (310.14(B))** (`EDS-26 Rev 4 §5.1`):
+  * Outdoor design dry-bulb **42 °C**, roof cable tray **46 °C** (`S = 1030 W/m²`, `ΔT_s = 14.05 K`, `N = 18` CCC, `k_t = 1.90`), earth ambient **27.45 °C** (NOAA `USW00003145` annual mean + 3 K), interior ambients **45 °C** (Mech Rm 121 / Fire Pump Rm 105: `F-01, F-03, B-11..B-15`) and **40 °C** (all other interior circuits per `M-501-C` Note 3).
+  * Duct-bank Neher-McGrath at **100% load factor** using full-width fluidised thermal backfill **ρ_e = 0.60 K·m/W** (rejecting native soil `0.95 K·m/W` per `GEO-4210-T §2.2` and `E-619`) and concrete encasement **ρ_c = 0.55 K·m/W**.
+* **Service Entrance (`SE-1`) & Duct-Bank Thermal Assignment:**
+  * `SE-1` is sized to MSB-1's **2000 A main bus** (`UFC 3-501-01 §3-2.3.3`; `EDS-26 §2.2`) as **6× 500 kcmil CU** (with `4/0 Cu` EGC per duct on 1600 A main OCPD) and evaluated for voltage drop at the **1600 A OCPD** reading (`1.043%`, accepted by `EDS-26 §2.3`).
+  * In `DB-1` (10 of 12 ducts available; `D11` & `D12` reserved), assigning `SE-1` to **`D1, D2, D5, D6, D9, D10`** and `F-10` (`2× 500 kcmil AL`) to **`D4, D8`** leaves column `D3, D7` as an empty thermal buffer: `SE-1` worst duct `D6` experiences **ΔT_m = 31.09 K** (`348.11 A/set = 2088.7 A ≥ 2000 A`), while `F-10` worst duct `D8` experiences **ΔT_m = 23.53 K** (`302.25 A/set = 604.5 A ≥ 600 A`).
+  * In `DB-2` (3 of 4 ducts available; `E4` reserved), `F-05` (`3× 600 kcmil AL`, `250 kcmil Cu` EGC) occupies **`E1, E2, E3`** (`ΔT_m = 1.54 K`).
+* **Voltage-Drop Budget Allocation:** Starts at **T-1 secondary lugs** (`WRPU-2026-0412`; `UFC 3-501-01 §3-2.7.4.2`) with **`transformer_reset = false`** across LV transformers `K-13` and `DP-3`'s integral 75 kVA transformer (`§3-2.7.4.5.3`). All 18 B-series branch circuits (10 under `LP-1`, 3 under `DP-3`, 5 under `MCC-1`) plus 6 dedicated equipment feeders treated as branches (`F-04, F-08, F-09, F-11, F-12, F-13`) inherit upstream drop:
+  * All 7 feeder chains are `≤ 2.777%` (`≤ 3.0%` limit): `SE-1` `1.043%`, `MCC-1` `2.575%`, `DP-2` `1.407%`, `K-13 pri` `1.547%`, `LP-1` `2.749%`, `DP-3` `2.581%`, `ATS-1` `2.777%`.
+  * All 24 branch/equipment-branch paths are `≤ 2.347%` individual (`≤ 3.0%`) and `≤ 4.928%` cumulative (`≤ 5.0%`), with `F-05` at `3× 600 kcmil AL` keeping `B-17` within `CMP-1`'s `#6 AWG` max lug without adapters.
+  * Fire pump `F-03` (`1× #1 CU`) meets NFPA 70 Art. 695 from `T-1`: **1.339% ≤ 5%** running (96 A) and **3.07% ≤ 15%** at locked rotor (543 A).
+* **Tray Fill & Standardization:** Roof tray `CT-R1` (`F-04, F-12` `2× 4/0 AL`; `F-08, F-13` `1× 4/0 AL`) sums to **12.206 in** including 6 EGCs (**10.404 in** phase-only) `≤ 16.200 in` (90% of 18 in). Project uses **4 distinct phase sizes `> #1 AWG`** (`4/0`, `300 kcmil`, `500 kcmil`, `600 kcmil`; 5 distinct `(size, material)` SKUs), within the `≤ 5` limit of `EDS-26 §3.4.2`.
+* **Installed Cost Ledger:** Total conductor length is **40,888 ft** (`≥ 38,000 ft` threshold), earning the **−6% campus quantity break** (`−$5,977.83`):
+  * Conductors (gross): `$99,630.54` (`$75,159.03` mat + `$24,471.51` lab)
+  * Campus quantity break (−6%): `−$5,977.83` (`−$4,509.54` mat `−$1,468.29` lab) → Net conductors: **`$93,652.71`**
+  * Terminations (90 set-ends): **`$9,671.70`** (`$5,140.92` mat + `$4,530.78` lab)
+  * Interior RSC raceway (4,257 ft): **`$47,715.60`** (`$21,462.60` mat + `$26,253.00` lab)
+  * **Installed Total:** **`$151,040.01`** (**`$97,253.01`** material + **`$53,787.00`** labour), independently verified with 0 errors and 0 warnings.

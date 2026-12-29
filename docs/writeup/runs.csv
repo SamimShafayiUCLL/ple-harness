@@ -1,0 +1,67 @@
+run,task,model,setup,score,usd,minutes,items,p,gate_share,earned,lost_constraints,lost_gate,lost_objective
+agy-heat-1,heat-rejection-life-cycle-cost,Neon,guidance,0.371,10.85,58,2,0.929,0.0,0.371,0.029,0.6,0.0
+agy-heat-2,heat-rejection-life-cycle-cost,Neon,guidance + reviewer,0.371,18.43,86,2,0.929,0.0,0.371,0.029,0.6,0.0
+agy-heat-3,heat-rejection-life-cycle-cost,Neon,guidance + reviewer,0.679,19.58,91,2,0.946,0.5,0.679,0.021,0.3,0.0
+agy-heat-5,heat-rejection-life-cycle-cost,Neon,guidance + reviewer,0.386,16.86,83,2,0.964,0.0,0.386,0.014,0.6,0.0
+agy-heat-6,heat-rejection-life-cycle-cost,Neon,guidance + reviewer,0.371,20.38,107,2,0.929,0.0,0.371,0.029,0.6,0.0
+agy-mv-1,mv-conveyance-study,Neon,guidance,0.36,16.8,69,5,0.901,0.0,0.36,0.04,0.6,0.0
+agy-mv-2,mv-conveyance-study,Neon,guidance,0.35,16.42,99,5,0.874,0.0,0.35,0.05,0.6,0.0
+agy-mv-3,mv-conveyance-study,Neon,guidance + reviewer,0.366,23.27,100,5,0.916,0.0,0.366,0.034,0.6,0.0
+agy-mv-4,mv-conveyance-study,Neon,guidance + reviewer,0.614,25.7,109,5,0.92,0.8,0.614,0.032,0.12,0.234
+app_trial/fix-1,fill-compaction-acceptance,Neon,plain + app fix,0.583,3.14,15,,,,,,,
+app_trial/fix-2,fill-compaction-acceptance,Neon,plain + app fix,0.62,3.78,16,,,,,,,
+app_trial/fix-3,fill-compaction-acceptance,Neon,plain + app fix,0.694,4.31,19,,,,,,,
+app_trial/fix-4,fill-compaction-acceptance,Neon,plain + app fix,0.685,3.76,16,,,,,,,
+app_trial/fix-5,fill-compaction-acceptance,Neon,plain + app fix,0.778,3.89,16,,,,,,,
+app_trial/fix-6,fill-compaction-acceptance,Neon,plain + app fix,0.62,3.12,14,,,,,,,
+app_trial/old-1,fill-compaction-acceptance,Neon,plain,0.704,4.59,19,,,,,,,
+app_trial/old-2,fill-compaction-acceptance,Neon,plain,0.778,3.56,16,,,,,,,
+app_trial/old-3,fill-compaction-acceptance,Neon,plain,0.639,4.2,18,,,,,,,
+app_trial/old-4,fill-compaction-acceptance,Neon,plain,0.704,3.87,16,,,,,,,
+app_trial/old-5,fill-compaction-acceptance,Neon,plain,0.602,4.64,19,,,,,,,
+app_trial/old-6,fill-compaction-acceptance,Neon,plain,0.565,4.48,21,,,,,,,
+claude/cooling-water-flush-plan,cooling-water-flush-plan,Opus 5.5,guidance + reviewer,0.925,39.95,249,6,0.993,1.0,0.925,0.003,0.0,0.072
+claude/data-hall-device-takeoff,data-hall-device-takeoff,Opus 5.5,guidance + reviewer,0.226,35.21,137,1,0.565,0.0,0.226,0.174,0.6,0.0
+claude/division-26-specifications,division-26-specifications,Opus 5.5,guidance + reviewer,0.312,42.87,106,4,0.78,0.0,0.312,0.088,0.6,0.0
+claude/eor-review-corrections,eor-review-corrections,Opus 5.5,guidance + reviewer,0.315,29.31,90,34,0.786,0.0,0.315,0.085,0.6,0.0
+claude/fire-test-validation-memo,fire-test-validation-memo,Opus 5.5,guidance + reviewer,0.769,14.72,44,,,,,,,
+claude/foundation-strategy,foundation-strategy,Opus 5.5,guidance + reviewer,0.758,30.94,122,4,0.969,1.0,0.758,0.013,0.0,0.229
+claude/frame-extension-method,frame-extension-method,Opus 5.5,guidance + reviewer,0.779,22.98,236,31,1.0,1,0.779,0.0,0.0,0.221
+claude/landscape-sheet-revision,landscape-sheet-revision,Opus 5.5,guidance + reviewer,0.831,19.02,50,,,,,,,
+claude/lv-cable-sizing,lv-cable-sizing,Opus 5.5,guidance + reviewer,0.684,33.26,104,22,0.94,0.955,0.684,0.024,0.027,0.265
+claude/seismic-diaphragm-shear,seismic-diaphragm-shear,Opus 5.5,guidance + reviewer,0.306,40.7,132,7,0.765,0.0,0.306,0.094,0.6,0.0
+compare/cooling-water-flush-plan-full,cooling-water-flush-plan,Neon,guidance + reviewer,0.369,24.66,98,6,0.924,0.0,0.369,0.031,0.6,0.0
+compare/cooling-water-flush-plan-plain,cooling-water-flush-plan,Neon,plain,0.319,17.19,76,6,0.799,0.0,0.319,0.081,0.6,-0.0
+compare/data-hall-device-takeoff-full,data-hall-device-takeoff,Neon,guidance + reviewer,0.365,18.66,123,1,0.913,0.0,0.365,0.035,0.6,0.0
+compare/data-hall-device-takeoff-plain,data-hall-device-takeoff,Neon,plain,0.365,14.89,101,1,0.913,0.0,0.365,0.035,0.6,0.0
+compare/fire-test-validation-memo-full,fire-test-validation-memo,Neon,guidance + reviewer,0.688,9.74,38,,,,,,,
+compare/fire-test-validation-memo-plain,fire-test-validation-memo,Neon,plain,0.635,3.88,16,,,,,,,
+compare/foundation-strategy-full,foundation-strategy,Neon,guidance + reviewer,0.528,22.62,96,4,0.953,0.25,0.528,0.019,0.45,0.003
+compare/foundation-strategy-plain,foundation-strategy,Neon,plain,0.531,13.09,63,4,0.953,0.25,0.531,0.019,0.45,0.0
+compare/frame-extension-method-full,frame-extension-method,Neon,guidance + reviewer,0.657,11.09,60,31,0.989,0.677,0.657,0.004,0.194,0.145
+compare/frame-extension-method-plain,frame-extension-method,Neon,plain,0.787,6.66,77,31,1.0,1,0.787,0.0,0.0,0.213
+compare/landscape-sheet-revision-full,landscape-sheet-revision,Neon,guidance + reviewer,0.857,13.53,43,,,,,,,
+compare/landscape-sheet-revision-plain,landscape-sheet-revision,Neon,plain,0.688,6.92,24,,,,,,,
+compare/lv-cable-sizing-full,lv-cable-sizing,Neon,guidance + reviewer,0.784,16.78,76,22,0.942,0.955,0.784,0.023,0.027,0.165
+compare/lv-cable-sizing-plain,lv-cable-sizing,Neon,plain,0.895,7.37,30,22,0.943,1.0,0.895,0.023,0.0,0.082
+compare/seismic-diaphragm-shear-full,seismic-diaphragm-shear,Neon,guidance + reviewer,0.294,19.84,86,7,0.735,0.0,0.294,0.106,0.6,-0.0
+compare/seismic-diaphragm-shear-plain,seismic-diaphragm-shear,Neon,plain,0.318,7.93,36,7,0.794,0.0,0.318,0.082,0.6,0.0
+extra/data-center-site-model-plain,data-center-site-model,Neon,plain,1.0,4.04,21,,,,,,,
+extra/data-hall-mep-routing-offset-plain,data-hall-mep-routing-offset,Neon,plain,0.919,12.89,58,,,,,,,
+extra/data-hall-mep-routing-plain,data-hall-mep-routing,Neon,plain,0.0,8.36,44,,,,,,,
+extra/division-26-specifications-plain,division-26-specifications,Neon,plain,0.499,17.66,60,4,0.867,0.25,0.499,0.053,0.45,-0.003
+extra/eor-review-corrections-plain,eor-review-corrections,Neon,plain,0.336,9.18,37,34,0.839,0.0,0.336,0.064,0.6,0.0
+extra/heat-rejection-life-cycle-cost-plain,heat-rejection-life-cycle-cost,Neon,plain,0.386,7.57,44,2,0.964,0.0,0.386,0.014,0.6,0.0
+extra/mv-conveyance-study-plain,mv-conveyance-study,Neon,plain,0.369,15.18,70,5,0.923,0.0,0.369,0.031,0.6,-0.0
+extra/roof-deck-design-plain,roof-deck-design,Neon,plain,0.343,10.87,56,6,0.857,0.0,0.343,0.057,0.6,0.0
+extra/wind-diaphragm-shear-plain,wind-diaphragm-shear,Neon,plain,0.36,8.91,64,7,0.901,0.0,0.36,0.04,0.6,0.0
+heat-basic-1,heat-rejection-life-cycle-cost,Opus 5.5,plain,0.386,18.2,60,2,0.965,0.0,0.386,0.014,0.6,0.0
+heat-full-1,heat-rejection-life-cycle-cost,Opus 5.5,guidance,0.692,18.2,48,2,0.982,0.5,0.692,0.007,0.3,0.001
+heat-v3-1,heat-rejection-life-cycle-cost,Opus 5.5,guidance + reviewer,0.692,23.72,70,2,0.982,0.5,0.692,0.007,0.3,0.001
+mv-basic-1,mv-conveyance-study,Opus 5.5,plain,0.339,15.65,52,5,0.848,0.0,0.339,0.061,0.6,0.0
+mv-full-1,mv-conveyance-study,Opus 5.5,guidance,0.363,19.32,56,5,0.908,0.0,0.363,0.037,0.6,0.0
+mv-v3-1,mv-conveyance-study,Opus 5.5,guidance + reviewer,0.361,26.08,75,5,0.903,0.0,0.361,0.039,0.6,0.0
+mv-v4-1,mv-conveyance-study,Opus 5.5,guidance + reviewer,0.356,25.5,78,5,0.889,0.0,0.356,0.044,0.6,0.0
+wind-basic-1,wind-diaphragm-shear,Opus 5.5,plain,0.327,14.75,92,7,0.817,0.0,0.327,0.073,0.6,0.0
+wind-full-1,wind-diaphragm-shear,Opus 5.5,guidance,0.305,14.76,85,7,0.762,0.0,0.305,0.095,0.6,0.0
+wind-v3-1,wind-diaphragm-shear,Opus 5.5,guidance + reviewer,0.276,25.41,103,7,0.69,0.0,0.276,0.124,0.6,0.0

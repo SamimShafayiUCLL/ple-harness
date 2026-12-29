@@ -1,0 +1,25 @@
+The Phase 1 foundation strategy package for the Cattail Run Data Campus (`AV-CR-2604`) has been delivered to [submission.zip](file:///filesystem/dc_structural__foundation_strategy__blind/output/submission.zip) (`50,904 bytes`), containing the six required files at the archive root:
+
+1. `foundation_geometry.json` — Complete BIM Parameter Standard (Rev. 2) geometry, rebar, concrete, bearing, settlement, RAP, and `W1` stability parameters for all 6 pads and 36 foundations (`0` nulls, `3 in` dimension grid, whole piers/feet).
+2. `ground_improvement_plan.json` — Campus ground-improvement programme (`n_s = 10.0`, `D_pier = 30 in`, `2` mobilised rigs, `$80,000.00` mobilisation, `1` production modulus test per improved pad, pad-specific `k_g`, maximum treatment depth, and total pier linear feet).
+3. `foundation_schedule.xlsx` — Owner template schedule populated with all 36 foundations, matching `foundation_geometry.json` cell-for-cell.
+4. `foundation_feasibility_matrix.md` — Pad-by-pad and foundation-by-foundation demand, bearing checks (Terzaghi, Meyerhof, Brinch Hansen `UFC 3-220-20 Table 5-8`, Vesic, and composite RAP capacity), settlement and `1/500` angular distortion checks, `W1` sliding/overturning/uplift checks, governing constraints, and side-by-side cost breakdowns of both spread-only and improved alternatives.
+5. `constraint_register.xlsx` — Owner template register containing `92` rows (`<= 96`; `82` live verified requirements with numeric governing values and `10` cancelled/superseded/out-of-scope records explicitly marked `Set aside` in `resolution`).
+6. `design_basis.md` — Opens with the required fenced JSON summary block followed by the full design basis covering governing criteria, rejected/superseded documents, bearing and settlement methods, pad `FS` authority, tolerable movement criteria vs. rejected `FHWA GEC 6` bridge limits, ground-improvement parameter authorities, conflict resolutions, and global campus optimisation.
+
+### Key Engineering & Optimisation Results
+
+* **Frost Protection**: NOAA NCEI `1981–2010` normals at `USC00444909` (LINCOLN, VA) give a 100-yr AFI of **`556 °F-days`** (`> 500 °F-days`), governing **`42 in`** minimum bearing depth per Loudoun County AHJ Letter `LC-BD-26-0774` Amendment 3 and `RFI-007` (superseded `1951–1980` value `416 °F-days` set aside).
+* **Optimal Campus Programme (Global Minimum over all 64 Pad Combinations)**: **`$348,208.47`** total (exact `$0.00` reconciliation across JSON, spreadsheets, and narrative), saving **`$459,223.11` (`56.9%`)** versus the all-spread baseline (`$807,431.58`) and **`$22,540.28`** versus the runner-up 3-improved-pad programme (`$370,748.75`).
+* **Rig Mobilisation**: **`2` rigs (`$80,000.00`)** at max `2` pads/rig (`Kettleridge KGS-26-0917` Sec. 4) — **`RIG-1`** serves `CR-P1, CR-P2` and **`RIG-2`** serves `CR-P4, CR-P6` (`258` total 30-in piers, `2,188.0 LF`, `4` production modulus tests). `CR-P4` captures `$22,540.27` in direct savings using `RIG-2`'s second slot at `$0` marginal mobilisation; `CR-P3` and `CR-P5` remain shallow spread footings (`Df <= 4.0 ft`, zero dewatering, zero open-cut side slopes).
+
+| Pad | Occupancy (`FS`) | Concrete (`f'c` / `max w/cm` / Exposure) | Spread-Only Cost | Improved Cost (excl. mob.) | Decision | `Df` | Pad Governing Constraint |
+|---|---|---|---:|---:|---|---:|---|
+| **`CR-P1`** | Light Industrial, Public (`3.5`) | `4000 psi` / `0.50` / `F1, W1, C1, S1` (`0.14%`) | `$236,490.07` | `$55,350.35` | `IMPROVED_SPREAD` | `42 in` | `SETTLEMENT` |
+| **`CR-P2`** | Light Industrial, Public (`3.5`) | `4500 psi` / `0.45` / `F1, W1, C1, S2` (`0.23%`) | `$252,765.21` | `$67,691.43` | `IMPROVED_SPREAD` | `42 in` | `SETTLEMENT` |
+| **`CR-P3`** | Light Industrial, Public (`3.5`) | `4000 psi` / `0.50` / `F1, W1, C1, S0` (`0.07%`) | `$30,908.09` | `$39,931.05` | `SPREAD` | `48 in` | `SETTLEMENT` |
+| **`CR-P4`** | Apartments, Office (`3.0`) | `4000 psi` / `0.50` / `F1, W1, C1, S1` (`0.11%`) | `$59,066.26` | `$36,525.99` | `IMPROVED_SPREAD` | `42 in` | `BEARING` |
+| **`CR-P5`** | Warehouse (`2.5`) | `5000 psi` / `0.40` / `F3, W1, C1, S0` (`0.05%`) | `$16,816.90` | `$33,292.56` | `SPREAD` | `42 in` | `BEARING` |
+| **`CR-P6`** | Light Industrial, Public (`3.5`) | `4500 psi` / `0.45` / `F1, W1, C1, S2` (`0.26%`) | `$202,295.05` | `$60,915.71` | `IMPROVED_SPREAD` | `42 in` | `ANGULAR_DISTORTION` |
+
+* **Verification**: Independent re-derivation on the extracted archive passed with **0 errors and 0 warnings** across bearing (all five drained methods + composite RAP + groundwater correction), settlement (`<= 0.996 in`), angular distortion (`<= 0.00192 <= 1/500`), explicit 2D pier circle packing (`R_a = 0.3397–0.4521`, `c-c >= 3.5 ft`, `q_g <= 17,964 psf`), `W1` stability (`FS_slide = 2.54–2.76 >= 2.0`, `e = 6.83–7.52 in <= B/6, L/6`, `FS_uplift = 2.93–3.11 >= 1.5`), RC shear/flexure (`phi_v = 0.75`, `rho >= 0.0018`, `>= 0.0030` split T&B `<= 12 in/face` on `h > 36 in`), 3-in width shrink + `>= 80%` utilization governing-constraint checks, and exact `$348,208.47` repricing.

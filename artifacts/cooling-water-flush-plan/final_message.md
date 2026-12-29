@@ -1,0 +1,23 @@
+Delivered the complete Tull Creek Data Hall Process Cooling Water (PCW) cleaning, flushing, passivation, and turnover commissioning package to:
+
+- `/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip` (36,472 bytes, ZIP integrity verified)
+
+### Archive Contents (7 Required Files)
+1. **`flush_plan.csv`** — 52 stage rows across circuits `C1`–`C8` (`HYDRO` filed only for unaccepted circuits `C3, C5, C6, C7` at `127.5 psig` / `2.0 h`; omitted for accepted circuits `C1, C2, C4, C8` with charts `TR-0412/413/415/419` on file). All Colebrook-White hydraulics, governing velocities, non-bypassed equipment checks (`ST-601 dP = 23.60 <= 25.0 ft`), rinse displacements, 7-link cascade chain, water/effluent accounting, and `RETAIN_AND_TOP_UP` turnover declarations reconcile exactly.
+2. **`chemistry_plan.csv`** — 40 dosing rows covering `CL-100` (`C1–C5, C7`), `CL-210` (`C6` wetted Al, `C8` hot-dip galvanized), `PD-45` (`4.0 ppm` active polymer on `CHEM_CLEAN`), and uniform **`Polysilicate-Azole`** (`PS-330`: `40 ppm SiO2` passivation / `80 ppm` maintenance; `TA-90` on copper-wetted `C4–C7`: `10 ppm TTA` passivation at intersected `pH 7.5–7.9` / `12 ppm` maintenance at `pH 7.5–8.5`; 14-day hold per current `UFC 3-230-13 Tables 5-14 & 5-15`; per-row upward whole-package rounding per `23 25 16 cl. 3.10 e`).
+3. **`acceptance_matrix.csv`** — 196 rows covering `RINSE`, `PASSIVATION`, `DISCHARGE`, and `TURNOVER` gates for all eight circuits (`<= 676.5 microS/cm`, `pH 7.5–7.9` rinse intersection, `>= 40 / >= 80 ppm SiO2`, `>= 10 ppm TTA` on `C4–C7`, `pH >= 6.0` & `<= 104 degF` discharge at `MH-14`, `<= 1,000 CFU/mL` total aerobic bacteria per `UFC Table 6-3`, `<= 250 mg/L CaCO3` hardness per `UFC Table 6-1`).
+4. **`schedule.csv`** — 62 activity rows achieving all milestones well ahead of contract dates (`TM-1` Day 0 <= Day 6, `TM-2` Day 10 <= Day 22, `TM-3` Day 37 <= Day 44, `TM-4` Day 37 / hour `901.14` <= Day 47 / hour `1,128`), respecting `SI-04` utility water reductions (Days 2, 3, 6), `SI-05` `FS-1200-A` hour-48 delivery, `SF-1` (`SV-2`) softener capacity (`<= 5,160 <= 5,231.1 gal/day` across Days 23, 25, 37 plus partial rinse softening on Days 8 & 10), and `SW-04`/`E-701` simultaneous panel kW caps.
+5. **`resources.json`** — Complete `skid_assignment` (`C1–C8`), `fleet_summary`, `water_profile`, `discharge_profile`, `power_check`, `chemical_orders` (`CL-210` Day -12, `CL-100` Day -10, `PS-330` Day -10, `PD-45` Day -7, `TA-90` Day -4), and programme & per-circuit apportioned `cost` breakdown.
+6. **`constraint_register.csv`** — 200 atomic rows citing only current, adopted project documents and clauses (zero superseded, cancelled, or non-adopted documents).
+7. **`MOP.md`** — Full execution narrative and design basis, including all eight `GOVERNING CONSTRAINT <circuit>: authorised programme discharge volume (margin 0.00743)` declarations, five-constraint margin table, document conflict resolutions, defects found (`TR-0414/416/417/418` missing, stale `RFI-031` cap, `UFC Table 5-14` unit typo), excluded/rejected documents list, `cl. 3.10 f` lump-sum scope exclusions, and `29 CFR 1910.1200` / `VD-07` Hazard Communication safety plan.
+
+### Key Engineering & Cost Results
+- **Total Programme Cost:** **`$47,179.39`**
+  - Skid Rental (`7` unit-days `FS-1200-A` on `C1, C2, C3, C8` + `7` unit-days `FS-600-A` on `C4, C5, C6, C7`; `FS-600-B` unhired): **$8,540.00**
+  - Commissioning Crew (`21` twelve-hour shifts, `CREW-1`): **$17,220.00**
+  - Construction Water (`498,365.0 gal` metered @ `$6.20/kgal` + `108,894.4 gal` trucked @ `$19.80/kgal`; avg `$8.6388/kgal`; peak day `89,506 gal <= 92,000 gal`, margin `>= 0.0271`): **$5,245.98**
+  - Sanitary Sewer Effluent (`496,284.15 gal <= 500,000 gal` `SW-03 Rev B` cap via 7-link cascade `C1->C5->C3->C4->C8->C2->C6->C7` saving `38,265.56 gal`; margin **`0.00743`**): **$4,665.07**
+  - Vacuum-Tanker Haul-Off (`26,466.33 gal` Cu/Zn-bearing `CHEM_CLEAN` streams from `C4–C8` @ `$168.00/kgal`): **$4,446.34**
+  - Water Treatment Chemicals (`24` `CL-100`, `6` `CL-210`, `8` `PD-45`, `18` `PS-330`, `8` `TA-90`): **$7,062.00**
+- **Governing Constraint (All 8 Circuits):** `authorised programme discharge volume` (`496,284.15 / 500,000 gal`, relative margin **`0.00743`**), strictly tighter than skid head (`>= 0.0336`), rinse endpoint (`>= 0.0107` conductivity / `>= 0.0362` displacements), daily water allocation (`>= 0.0271`), and tie-in temporary power (`>= 0.2105`).
+- **Verification:** Passed independent end-to-end adversarial audit against raw source schedules, drawings, scanned PDFs, and standards with **0 errors and 0 warnings**.

@@ -1,0 +1,146 @@
+{
+  "cooling-water-flush-plan": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.319444,
+    "model": "gemini-4-neon",
+    "run": "cooling-water-flush-plan-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "data-center-site-model": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 1.0,
+    "model": "gemini-4-neon",
+    "run": "data-center-site-model-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "data-hall-device-takeoff": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.365217,
+    "model": "gemini-4-neon",
+    "run": "data-hall-device-takeoff-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "data-hall-mep-routing": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.0,
+    "model": "gemini-4-neon",
+    "run": "data-hall-mep-routing-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "data-hall-mep-routing-offset": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.9191919191919192,
+    "model": "gemini-4-neon",
+    "run": "data-hall-mep-routing-offset-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "division-26-specifications": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.499319,
+    "model": "gemini-4-neon",
+    "run": "division-26-specifications-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "eor-review-corrections": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.33568627450980393,
+    "model": "gemini-4-neon",
+    "run": "eor-review-corrections-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "fill-compaction-acceptance": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.6203703703703703,
+    "model": "gemini-4-neon",
+    "run": "app_trial/fix-6",
+    "settings": "the entry's (plain, app fix)"
+  },
+  "fire-test-validation-memo": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.6346153846153846,
+    "model": "gemini-4-neon",
+    "run": "fire-test-validation-memo-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "foundation-strategy": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.53125,
+    "model": "gemini-4-neon",
+    "run": "foundation-strategy-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "frame-extension-method": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.7875,
+    "model": "gemini-4-neon",
+    "run": "frame-extension-method-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "heat-rejection-life-cycle-cost": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.385714,
+    "model": "gemini-4-neon",
+    "run": "heat-rejection-life-cycle-cost-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "landscape-sheet-revision": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.6883116883116883,
+    "model": "gemini-4-neon",
+    "run": "landscape-sheet-revision-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "lv-cable-sizing": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.8948932544863866,
+    "model": "gemini-4-neon",
+    "run": "lv-cable-sizing-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "mv-conveyance-study": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.36913982569154985,
+    "model": "gemini-4-neon",
+    "run": "mv-conveyance-study-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "roof-deck-design": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.342857,
+    "model": "gemini-4-neon",
+    "run": "roof-deck-design-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "seismic-diaphragm-shear": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.31764705882352945,
+    "model": "gemini-4-neon",
+    "run": "seismic-diaphragm-shear-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  },
+  "wind-diaphragm-shear": {
+    "ended": "done",
+    "harness": "python agy/serve.py",
+    "local_reward": 0.36031746031746037,
+    "model": "gemini-4-neon",
+    "run": "wind-diaphragm-shear-plain",
+    "settings": "the entry's (plain); the task has no apps of its own, so the app fix does not act"
+  }
+}

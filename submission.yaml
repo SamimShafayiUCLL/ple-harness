@@ -1,0 +1,31 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# The submitted entry: the Antigravity CLI (agy) harness on Gemini 4 Neon, modified from the kit's agy-gemini sample.
+# Keep it the same as agy/submission.yaml.
+name: ple-harness-agy
+model_api: google-cloud/gemini-4-neon
+install: bash {src}/agy/install.sh
+serve: /opt/harness/venv/bin/python {src}/agy/serve.py
+env:
+  AGY_EFFORT: "xhigh"
+  # The harness's own guidance, ledger, checks and reviewer are off: over 8 dev tasks they scored 0.568 at $17.12 a task,
+  # these settings 0.567 at $9.74 (docs/plans/compare-plain-agy.md). What stays on: the choice of app tools and the saving of
+  # long app results (agy/apps.py), the reminder of a missing deliverable, and the resume after errors.
+  PROMPT_STYLE: "basic"
+  REVIEW_ROUNDS: "0"
+  VERIFY_ROUNDS: "0"
+  LINT: "0"
+  FINAL_CHECK: "0"
+  LEDGER: "0"
