@@ -44,8 +44,8 @@ the first, the agent had calculated a margin of 0.09% and called it safe. Our gu
 **A rule applied to a length instead of a thing.** A manhole is required within a given distance of every riser. Several trials read this as a maximum
 cable length and built none. We added a sentence about exactly this kind of rule. A later trial had it in its prompt and made the same mistake.
 
-**One missing row.** The same task wants every governing clause in a register. In eight of nine trials a hard row was missing, a different one each
-time, and that closes the gate for all items. The clause had usually been read.
+**One missing row.** The same task wants every governing clause in a register. In eight of nine trials a hard row was missing, not always the same
+one, and that closes the gate for all items. The clause had usually been read.
 
 **A check that shares the author's mistake.** Two trials reported "601 of 601" and "659 of 659" checks passed and failed the gate. The checks used the
 same reading as the design.
