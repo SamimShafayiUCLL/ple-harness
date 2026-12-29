@@ -85,7 +85,30 @@ repair stays if it is not below. On this task it changes nothing that can be sho
 Ten development tasks, one run each, full harness on the Claude Code CLI at maximum effort: mean 0.591 at $30.90. On the eight tasks of section 1: Opus 0.660 at $29.60,
 Neon 0.568 at $17.12. We had planned 17 tasks and stopped at ten for cost.
 
-## 5. What the entry's settings score
+## 5. A third session that compares two drafts
+
+A fresh session got both answers of each pair in section 1 (deliverable and closing message, nothing about scores), was told to list every difference, to settle each from the source
+documents, to re-check the hard limits, and to deliver its own version. **Rule set before the first run:** build it into the entry at +0.08 or more over the mean of the two drafts.
+
+| Task | `bare` draft | `full` draft | Third session | Cost of the third session |
+|---|---|---|---|---|
+| data-hall-device-takeoff | 0.365 | 0.365 | 0.348 | $6.12 |
+| fire-test-validation-memo | 0.635 | 0.688 | 0.688 | $5.94 |
+| seismic-diaphragm-shear | 0.318 | 0.294 | 0.282 | $6.43 |
+| foundation-strategy | 0.531 | 0.528 | 0.531 | $10.33 |
+| frame-extension-method | 0.787 | 0.657 | 0.645 | $5.58 |
+| landscape-sheet-revision | 0.688 | 0.857 | 0.701 | $5.32 |
+| cooling-water-flush-plan | 0.319 | 0.369 | 0.314 | $13.00 |
+| lv-cable-sizing | 0.895 | 0.784 | 0.906 | $6.49 |
+
+**Result: -0.016** (standard error 0.017) against the mean of the drafts. It is not in the entry.
+
+- **The decisive errors are shared.** Both drafts of the device takeoff miss the same two checks. In the cooling-water task every hard check the better draft fails is, on all
+  circuits but one, also failed by the other. Comparing drafts shows nothing there.
+- **Where the drafts differ, the third session can take the wrong side.** In the frame extension one draft passed every item and the other failed one rule on a third of them; the third
+  session delivered the failing version. In the cooling-water task it brought back two errors that only one draft had. In the cable sizing it chose rightly.
+
+## 6. What the entry's settings score
 
 17 development tasks without apps, one run each: mean 0.515 at $10.15. These answers, and one for a task with apps, are in `artifacts/`: for each task the latest run
 with the entry's settings, none chosen by score.

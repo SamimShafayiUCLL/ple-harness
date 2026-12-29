@@ -93,6 +93,10 @@ Scoring saved answers inside nine runs shows why. The self-review changed one sc
 average, nearly all of it in the run of section 4; the other eight average 0.003. It did find real errors. But an item pays only when its last hard miss
 is gone: in the Neon run of the cooling-water task the reviewer step cut the failed hard checks from as many as four per circuit to one or two, and no circuit passed.
 
+**Two drafts and a judge between them** did not help either. A fresh session got both answers of each pair and had to settle every difference from the documents. It scored 0.016
+below the mean of its drafts, against +0.08 needed by a rule we had set before. Two reasons are visible. The decisive errors are shared: both drafts of the device takeoff miss the same
+two checks, so there is no difference to find. And where drafts differ, the session can take the wrong side: in the frame extension one draft was entirely right, and it delivered the other's error.
+
 **Noise.** From the organisers' published spreads, two single runs on one task must differ by about 0.40 to mean anything. Early on we took a 0.679 for progress;
 the next runs with nearly the same prompts gave 0.386 and 0.371.
 
@@ -133,6 +137,6 @@ by every later call, so a written token costs about $23 per million over a sessi
   cover 18 of the 29 development tasks: for each, the latest Neon run with the entry's settings, none chosen by score. The other 11 need apps we could not run.
 - We built the harness, ran the experiments and wrote this text with the help of an AI coding assistant (Claude Code).
 
-**Next:** several cheap independent drafts, compared where they disagree, for the price of one reviewed answer. We have not tested this.
+**Next:** the errors that close the gate are misreadings that a second look by the same model repeats. We would test drafts and reviewers from different models. We have not done that.
 
 Code: <https://github.com/SamimShafayiUCLL/ple-harness>, Apache-2.0, based on the organisers' `agy-gemini` and `custom-openai` samples.
