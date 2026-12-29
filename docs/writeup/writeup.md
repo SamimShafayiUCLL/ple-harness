@@ -118,8 +118,23 @@ With its final settings the entry averages 0.51 at $10.15 over the 17 developmen
 
 ## 7. Two models, one harness
 
-The full harness also runs on the Claude Code CLI with Opus 5.5. On the eight tasks above, Opus scored 0.660 at $29.60, Neon 0.568 at $17.12. Both lose their points at
-the gate (section 3), and in both the self-review moved almost nothing. With one run per task the gap between the models is not proven.
+The full harness also runs on the Claude Code CLI with Opus 5.5. The eight tasks of section 5, one run each:
+
+| Task | Neon, bare | Neon, full | Opus 5.5, full |
+|---|---|---|---|
+| Device takeoff | 0.365 | 0.365 | 0.226 |
+| Fire-test memo | 0.635 | 0.688 | 0.769 |
+| Seismic diaphragm | 0.318 | 0.294 | 0.306 |
+| Foundations | 0.531 | 0.528 | 0.758 |
+| Frame extension | 0.787 | 0.657 | 0.779 |
+| Landscape sheets | 0.688 | 0.857 | 0.831 |
+| Cooling water | 0.319 | 0.369 | 0.925 |
+| Cable sizing | 0.895 | 0.784 | 0.684 |
+| **Mean** | **0.567** | **0.568** | **0.660** |
+| Cost per task | $9.74 | $17.12 | $29.60 |
+
+What holds for both models: the points are lost at the gate (section 3), and the self-review moves almost nothing. The reviewer paid off clearly once, on Opus. Opus costs three times
+as much as bare Neon; with one run per task its lead is not proven.
 
 ## 8. Cost and scaling (Figure 2)
 
@@ -133,7 +148,8 @@ by every later call, so a written token costs about $23 per million over a sessi
 
 - One run per task and side; 22 of the 45 trials are on three tasks we had tuned on.
 - We read development graders to understand failures and used only general lessons. The harness never sees them.
-- Trials ran on personal subscriptions and API credits, in Linux on a laptop, partly with a newer CLI (1.6.4) than the entry's. The committed artifacts
+- Neon and Opus ran on personal subscriptions and API credits, in Linux on a laptop, partly with a newer CLI (1.6.4) than the entry's. Judged tasks were scored with Claude Opus 5.5 as the
+  judge. The committed artifacts
   cover 18 of the 29 development tasks: for each, the latest Neon run with the entry's settings, none chosen by score. The other 11 need apps we could not run.
 - We built the harness, ran the experiments and wrote this text with the help of an AI coding assistant (Claude Code).
 
