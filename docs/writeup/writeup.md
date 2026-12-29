@@ -131,6 +131,7 @@ by every later call, so a written token costs about $23 per million over a sessi
 - We read development graders to understand failures and used only general lessons. The harness never sees them.
 - Trials ran on personal subscriptions and API credits, in Linux on a laptop, partly with a newer CLI (1.6.4) than the entry's. The committed artifacts
   cover 18 of the 29 development tasks: for each, the latest Neon run with the entry's settings, none chosen by score. The other 11 need apps we could not run.
+- We built the harness, ran the experiments and wrote this text with the help of an AI coding assistant (Claude Code).
 
 **Next:** several cheap independent drafts, compared where they disagree, for the price of one reviewed answer. We have not tested this.
 
